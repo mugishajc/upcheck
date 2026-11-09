@@ -5,9 +5,10 @@ __pycache__/
 instance/
 .venv/
 venv/
-.env
 .pytest_cache/
 .ruff_cache/
 .coverage
 htmlcov/
 .DS_Store
+config.bat
+node_modules
